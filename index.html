@@ -657,7 +657,7 @@ footer .copy{font-size:.7rem;letter-spacing:.06em;text-transform:none;color:var(
   <div class="wrap">
     <div class="ek">ੴ</div>
     <p>jagroopgill.com</p>
-    <p class="copy">© 2026 Jagroop Gill. All rights reserved.</p>
+    <p class="copy">© <span id="year"></span> Jagroop Gill. All rights reserved.</p>
   </div>
 </footer>
 
@@ -766,6 +766,10 @@ footer .copy{font-size:.7rem;letter-spacing:.06em;text-transform:none;color:var(
   };
   onScroll();
   window.addEventListener('scroll', onScroll, {passive:true});
+
+    // Automatic copyright year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
 })();
 </script>
 
